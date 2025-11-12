@@ -158,7 +158,6 @@ fun ProfileScreen(
                 singleLine = false
             )
 
-            // --- SECCIÓN GALERÍA ---
             Spacer(Modifier.height(24.dp))
 
             Text(
@@ -454,7 +453,6 @@ fun FullScreenGalleryViewer(
     onDismiss: () -> Unit
 ) {
     val context = LocalContext.current
-    // Estado para el Pager, inicializado en la imagen que el usuario clickeó
     val pagerState = rememberPagerState(
         initialPage = initialIndex,
         pageCount = { uris.size }
