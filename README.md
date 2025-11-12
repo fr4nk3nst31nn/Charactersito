@@ -1,5 +1,4 @@
-Gradle dependencies:
-
+```Gradle dependencies:
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -69,8 +68,9 @@ dependencies {
     implementation("androidx.compose.material:material-icons-extended:1.6.8")
 
 }
+```
 
-libs.versions:
+```libs.versions:
 
 [versions]
 agp = "8.13.1"
@@ -99,6 +99,7 @@ androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "u
 androidx-compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
 androidx-compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
 androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+```
 
 
 [plugins]
